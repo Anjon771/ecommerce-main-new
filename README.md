@@ -1,19 +1,20 @@
-## It is an Online Shopping web application developed using Vuejs, Swiperjs, Pinia and JavaScript.
+# Face Down
 
-### Technology used in this Project:
+A phone case shop page where a phone slips, falls, lands face down and is slowly turned over as you scroll It works on phones and computers.
 
-- Vuejs
-- Pinia
-- Swiperjs
-- Html
-- Sass
+Redesigned by [Anjon](https://github.com/Anjon771).
 
-### Some Screenshots of this Project:
+## Run it
 
-# ![Category page](public/a2.png)
+Open `index.html` in a browser. There is nothing to install.
 
-# ![Category page](public/a3.png)
+## Change it
 
-# ![Mobile menu](public/a4.png)
+- Items, prices and text: `data.js`
+- Colours: the `:root` line in `style.css`
 
-- [Demo version](https://ecommerce-demo-project.vercel.app/)
+This is a demo. Orders are not sent anywhere.
+
+## Source
+
+Based on ecommerce The page, styles and scripts were rewritten; the images come from the original.
